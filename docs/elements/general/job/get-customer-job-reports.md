@@ -20,7 +20,7 @@ This section outlines the details of the HTTP method and endpoint used to retrie
 |-----------|--------|------------|
 | GET | `partner/external/v3/general/customers/{customerId}/jobs/{jobId}/report-details` | Retrieves the backup job report details of Cloud Backup for Microsoft 365 of a specific customer.|
 
-## Request
+## URL Parameters
 
 This section outlines the parameters required to specify which customer and job you want to retrieve.
  
@@ -28,7 +28,14 @@ This section outlines the parameters required to specify which customer and job 
 | --- | --- | --- | --- |
 | customerId    | The ID of the customer. | string | Yes |
 | jobId | The ID of the job. | string | Yes |
-| pageSize | The page index for range paging (1, 1000). | integer | Yes |
+
+## Query Parameters
+
+This section outlines the parameters that allow users to specify pagination.
+
+| Parameter | Description | Type | Required |
+| --- | --- | --- | --- |
+| pageSize | The number of items on a page (1-1000). | integer | Yes |
 | skipToken | The next page token. | string | No |
 
 ## Response
@@ -37,9 +44,9 @@ If the request has been successfully processed, a 200 OK response will be return
 
 | Field | Description | Type |
 | --- | --- | --- |
-| data    | The information of the backup job report.     | `List<JobReportDetails>` |
-| metadata.skipToken    | The page size used for the result.         | string |
-| metadata.totalCount    | The total number of protected objects.         | string |
+| data    | The information of the backup job report.| `List<JobReportDetails>` |
+| metadata.skipToken   | The token for the next page.| string |
+| metadata.totalCount   | The number of items on the current page.| integer |
 
 ### Job Report Information
  
@@ -80,8 +87,8 @@ For more details on the HTTP status code, refer to [Http Status Code](https://le
         }
     ],
     "metadata": {
-        "skipToken": "||1%2152%21QmFja3VwU3VtbWFyeV9DRkIyMDI2MDkxNDE2MTczNzkyNzc5NA--%201%2176%21U2tpcGVkX09mZmljZTM2NVVzZXJfMDI3OGU4NDYtZDUyNS00ODc0LTlmZDAtNzgzMmNkOGE4M2Y0", // The skip token for pagination
-        "totalCount": 1 // The total number of protected objects
+        "skipToken": "||1%2152%21QmFja3VwU3VtbWFyeV9DRkIyMDI2MDkxNDE2MTczNzkyNzc5NA--%201%2176%21U2tpcGVkX09mZmljZTM2NVVzZXJfMDI3OGU4NDYtZDUyNS00ODc0LTlmZDAtNzgzMmNkOGE4M2Y0", // The token for the next page
+        "totalCount": 1 // The number of items on the current page
     }
 }
 ```

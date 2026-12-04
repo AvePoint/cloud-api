@@ -12,6 +12,8 @@
   href: google/toc.yml
 - name: Cloud Backup for Salesforce®
   href: salesforcebackup/toc.yml  
+- name: Cloud Backup for SaaS Applications
+  href: saas-backup/toc.yml
 - name: EnPower
   href: enpower/toc.yml
 - name: Insights

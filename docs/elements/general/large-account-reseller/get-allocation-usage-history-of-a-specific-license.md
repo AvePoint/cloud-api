@@ -34,7 +34,7 @@ This section outlines the request body parameters required to specify the resell
 
 |Parameter|Description | Type|Required?|
 |---|---|---|---|
-|ResellerIds|Use this if you want to filter resellers by ID. |`list<string>`|No|
+|resellerIds|Use this if you want to filter resellers by ID. |`list<string>`|No|
 
 ## Response
 
@@ -79,7 +79,7 @@ For more details on the HTTP status code, refer to [Http Status Code](https://le
 {
     "data": [
         {
-            "resellerId": "9d32f11c-aaaa-bbbb-cccc-8fa729bc6103", // The ID of the reseller.
+            "resellerId": "9d32f11c-****-****-****-8fa729bc6103", // The ID of the reseller.
             "email": "admin@subreseller.com", // The reseller's email for the Elements account.
             "organization": "Sub Reseller Demo Org", // The company/organization name of the reseller.
             "assignedDate": "2026-02-01T00:00:00Z", // The date when user seats were allocated. It must be in the ISO 8601 format.

@@ -2,6 +2,23 @@
 
 This document provides a detailed log of changes, updates, and enhancements made to the AvePoint Graph API. It includes information on newly introduced features, improvements to existing functionalities, and any fixes applied. Stay up-to-date with the latest modifications to ensure optimal integration and utilization of the API.
 
+## December 6, 2026
+
+### Added
+
+- **EnPower**
+  - Introduced the following new endpoints:
+    - `/m365management/groups` for retrieving details of Microsoft 365 Groups, security groups, distribution groups, and mail-enabled security groups.
+    - `/m365management/sharepointsites` for retrieving details of SharePoint Online sites.
+    - `/m365management/objects` for retrieving details of Groups, Group team sites, SharePoint site collections, and Teams in the EnPower **Overview** report.
+
+- **Cloud Backup for SaaS Applications**
+  - Introduced the following new endpoints:
+    - `/backup/saas/confluence/jobs` for retrieving Confluence backup jobs.
+    - `/backup/saas/confluence/jobs/{jobId}` for retrieving details of a specific Confluence backup job.
+    - `/backup/saas/jira/jobs` for retrieving Jira backup jobs.
+    - `/backup/saas/jira/jobs/{jobId}` for retrieving details of a specific Jira backup job.
+
 ## September 10, 2026
 
 ### Added

@@ -81,6 +81,30 @@ With the following API Methods, data of your resource mailboxes, shared mailboxe
 | GET | `/smp/exchange/resourcemailboxes` | [Resource Mailboxes](../enpower/exchange/resourcemailboxes.md) |
 | GET | `/smp/exchange/mailboxes` | [User or Shared Mailboxes](../enpower/exchange/userandsharedmailboxes.md) |
 
+## API Methods for Microsoft 365 Groups Data Retrieval
+
+With the following API method, details of your Microsoft 365 Groups, security groups, distribution groups, and mail-enabled security groups can be retrieved.
+
+| API Method | Endpoint | Documentation |
+| --- | --- | --- |
+| GET | `/m365management/groups` | [Group Details](../enpower/groups.md) |
+
+## API Methods for SharePoint Online Site Data Retrieval
+
+With the following API method, details of your SharePoint Online sites can be retrieved.
+
+| API Method | Endpoint | Documentation |
+| --- | --- | --- |
+| GET | `/m365management/sharepointsites` | [SharePoint Online Site Details](../enpower/sharepoint.md) |
+
+## API Methods for Overview Report Object Data Retrieval
+
+With the following API method, details of your Groups, Group team sites, SharePoint site collections, and Teams in the EnPower **Overview** report can be retrieved.
+
+| API Method | Endpoint | Documentation |
+| --- | --- | --- |
+| GET | `/m365management/objects` | [Overview Report Objects](../enpower/objects.md) |
+
 ## API Methods for End-of-Life Objects Retrieval
 
 With the following API Methods, data of your end-of-life Groups, SharePoint Online sites, and Teams can be retrieved.
