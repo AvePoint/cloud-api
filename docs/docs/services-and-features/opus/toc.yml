@@ -1,10 +1,10 @@
 - name: Overview
   href: overview.md
 - name: Integrate with Data Storage Systems
-  href: integratewithdatastoragesystems/toc.yml
+  href: integrate-with-data-storage-systems/toc.yml
 - name: Restore Archived Data
-  href: restorearchiveddata/toc.yml
+  href: restore-archived-data/toc.yml
 - name: Generate Site Metrics Report
-  href: generatesitemetricsreport.md
+  href: generate-site-metrics-report.md
 - name: Restore Archived Data (Legacy)
-  href: restorearchiveddatalegacy/toc.yml
+  href: restore-archived-data-legacy/toc.yml

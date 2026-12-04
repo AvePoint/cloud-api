@@ -12,5 +12,7 @@
   href: accept-assigned-licenses.md
 - name: Reject Assigned Pooled Subscriptions
   href: reject-assigned-licenses.md
+- name: Retrieve Customer Information of a Reseller
+  href: get-reseller-assigned-customers.md
 - name: Retrieve Audit Log Records
   href: get-common-audit-log-T2-reseller.md

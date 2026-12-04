@@ -27,13 +27,16 @@ This section outlines the request body parameters required to specify the pooled
 |---|---|---|---|
 |licenseId|The ID of the pooled subscription.|string|Yes|
 |product|The product code: <ul><li>**2048** - Cloud Backup for Microsoft 365</li><li>**40** - Baseline management</li><li>**42** - Workspace management</li><li>**49** - User and device management</li><li>**65** - Workspace management - Storage optimization</li></ul> |integer|Yes|
-|UserSeat|The number of allocated user seats. |integer|Yes|
-|ExpirationTime|The expiration time of the assigned pooled subscription. The time must be in the ISO 8601 format.|string|Yes|
-|StartDate|The effective start date. The date must be in the ISO 8601 format. Note that this is for the Fly service only.|string|No|
-|PaymentType|The payment type of the pooled subscription:<ul><li>**0** - Prepaid</li><li>**1** - Pay as you go</li></ul>|integer|Yes|
-|IsSameAsPool|Indicates whether the expiration time should be same as the pooled subscription. |bool|Yes|
-|UnitPrice|The price charged per seat. |decimal|No|
-|Currency|The price currency code.|string|No|
+|userSeat|The number of allocated user seats. |integer|Yes|
+|expirationTime|The expiration time of the assigned pooled subscription in the ISO 8601 format.|string|Yes|
+|startDate|The effective start date in the ISO 8601 format. This is for the Fly service only.|string|No|
+|paymentType|The payment type of the pooled subscription:<ul><li>**0** - Prepaid</li><li>**1** - Pay as you go</li></ul>|integer|Yes|
+|isSameAsPool|Whether the expiration time is the same as the pooled subscription. <ul><li>**true** - Same as the pool</li><li>**false** - Different from the pool</li></ul> |bool|Yes|
+|unitPrice|The price charged per seat. |decimal|No|
+|currency|The price currency code.|string|No|
+
+>[!NOTE]  
+>If **isSameAsPool** is **false**, **expirationTime** must be provided. If **expirationTime** is provided, **isSameAsPool** is not required.
 
 ## Response
 
@@ -49,8 +52,23 @@ If the request has been successfully processed, a 200 OK response will be return
 
 To use this API, send a POST request to the specified endpoint, including necessary parameters as defined in the references.
 
+**URL**
+
 ```json
-POST https://graph.avepointonlineservices.com/partner/external/v3/general/partners/t2-reseller/resellers/9d32f11c-****-****-****-8fa729bc6103/licenses
+https://graph.avepointonlineservices.com/partner/external/v3/general/partners/t2-reseller/resellers/9d32f11c-****-****-****-8fa729bc6103/licenses
+```
+
+**Body (raw-JSON)**
+
+```json
+{
+    "licenseId": "7a49b760-****-****-****-ca858237a2f1", // The ID of the pooled subscription
+    "product": 2048, // The product code
+    "isSameAsPool": true, // Whether the expiration time is the same as the pooled subscription
+    "paymentType": 0, // The payment type of the pooled subscription
+    "userSeat": 1, // The number of allocated user seats
+    "expirationTime": "1/1/2027T12:59:59Z"
+}
 ```
 
 ## Response Sample
@@ -61,7 +79,7 @@ For more details on the HTTP status code, refer to [Http Status Code](https://le
 
 ```json
 {
-  "resellerId":"9d32f11c-aaaa-bbbb-cccc-8fa729bc6103", // The ID of the reseller
+  "resellerId":"9d32f11c-****-****-****-8fa729bc6103", // The ID of the reseller
   "product":2048, // The product code
   "status":1 // The status code
 }

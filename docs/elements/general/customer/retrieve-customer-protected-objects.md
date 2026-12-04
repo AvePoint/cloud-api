@@ -1,6 +1,8 @@
-# Retrieve Customer Protected Objects
+# Retrieve Customer Protected Objects (Legacy)
 
 Use this API to retrieve customer's protected objects of Cloud Backup for Microsoft 365.
+
+We recommend that you use the latest version of the [API](../../general/customer/retrieve-customer-protected-data.md) for retrieving customer protected objects, as this legacy version may be deprecated in the future.
 
 ## Permissions
 
@@ -27,8 +29,13 @@ This section outlines the parameters required to specify which customer and modu
 |---|---|---|---|
 | customerId | The ID of the customer. | string | Yes |
 | module | The value of the backup module. <ul><li>**0** - Exchange Online mailboxes</li><li>**1** - SharePoint Online</li><li>**2** - OneDrive</li><li>**3** - Microsoft 365 Groups</li><li>**5** - Exchange Online Public Folders</li><li>**6** - Microsoft Teams</li><li>**9** - Viva Engage</li><li>**10** - Microsoft Teams chat</li><li>**11** - Power BI</li><li>**12** - Power Automate</li><li>**14** - Power Apps</li><li>**15** - Copilot Studio Agents</li></ul>| integer| Yes |
-| pageSize | The page index for range paging. (1, 1000) | integer | Yes |
-| skipToken | The next page token. | string | No |
+
+## Query Parameters
+
+| Parameter | Description | Type | Required |
+|---|---|---|---|
+| pageSize | The number of items on a page. (1-1000) | integer | Yes |
+| skipToken | The token for the next page. | string | No |
 
 ## Response
 
@@ -37,8 +44,8 @@ If the request has been successfully processed, a 200 OK response will be return
 | Field | Description | Type |
 |---|---|---|
 | data | The information of the protected objects returned by the API. | `List<ProtectedObject>` |
-| metadata.skipToken | The page size used for the result. | string |
-| metadata.totalCount | The total number of protected objects. | integer |
+| metadata.skipToken | The token for retrieving the next page. | string |
+| metadata.totalCount | The number of protected objects returned on the current page. | integer |
 
 
 **Protected Object Information**
@@ -76,8 +83,8 @@ If the request has been successfully processed, a 200 OK response will be return
     ...
   ],
   "metadata": {
-    "skipToken": "4GIMAVngRri1ua0Kz2Tpjc8flbzJBsxikoRQHGYc5N7druLZYdlbGtKKgg==", // The page size used for the result
-    "totalCount": 1 // The total number of protected objects
+    "skipToken": "4GIMAVngRri1ua0Kz2Tpjc8flbzJBsxikoRQHGYc5N7druLZYdlbGtKKgg==", // The token for the next page
+    "totalCount": 1 // The number of protected objects on the current page
   }
 }
 ```
@@ -106,8 +113,8 @@ If the request has been successfully processed, a 200 OK response will be return
         }
     ],
     "metadata": {
-        "skipToken": "W4hoOmj2XZvar5Ir7+CVg3IYgo3eL9kUtd7JZtmF4FYLdd0grwanhaLnrg==", // The page size used for the result
-        "totalCount": 1 // The total number of protected objects
+        "skipToken": "W4hoOmj2XZvar5Ir7+CVg3IYgo3eL9kUtd7JZtmF4FYLdd0grwanhaLnrg==", // The token for the next page
+        "totalCount": 1 // The number of protected objects on the current page
     }
 }
 ```

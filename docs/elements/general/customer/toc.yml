@@ -4,3 +4,5 @@
   href: onboard-customer.md
 - name: Retrieve Customer Protected Objects
   href: retrieve-customer-protected-objects.md
+- name: Retrieve Customer Protected Data
+  href: retrieve-customer-protected-data.md

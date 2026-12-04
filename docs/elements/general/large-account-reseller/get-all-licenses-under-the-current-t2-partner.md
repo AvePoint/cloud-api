@@ -34,7 +34,7 @@ This section outlines the request body parameters required to specify the pooled
 
 |Parameter|Description | Type|Required?|
 |---|---|---|---|
-|LicenseIds|Use this if you want to filter pooled subscriptions by ID.|`list<string>`|No|
+|licenseIds|Use this if you want to filter pooled subscriptions by ID.|`list<string>`|No|
 
 ## Response
 

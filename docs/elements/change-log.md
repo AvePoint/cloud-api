@@ -2,6 +2,26 @@
 
 This document provides a detailed log of changes, updates, and enhancements made to the Elements API. It includes information on newly introduced features, improvements to existing functionalities, and any fixes applied. Stay up-to-date with the latest modifications to ensure optimal integration and utilization of the API.
 
+## December 2026
+
+### Added
+
+- `/partner/external/v3/general/customers/{customerId}/tenants/{tenantId}/data-protection/users/search` for retrieving the protected status of users in the customer's tenant by Cloud Backup for Microsoft 365 and their protected objects.
+
+- `/partner/external/v3/general/partners/t2-reseller/resellers/{resellerId}/customers/batch` for retrieving customers who have been assigned pooled subscriptions from a reseller under the current LAR.
+
+- `/partner/external/v3/general/customers/{customerId}/iaas-paas/backup-status` for retrieving a customer's Cloud Backup for IaaS + PaaS backup status for each module.
+
+- `/partner/external/v3/general/customers/{customerId}/iaas-paas/devops-discovery-details` for retrieving Azure DevOps discovery details of the Cloud Backup for IaaS + PaaS service for a customer.
+
+- `/partner/external/v3/general/customers/{customerId}/iaas-paas/object-count` for retrieving the total and protected object counts by module for a customer's Cloud Backup for IaaS + PaaS service.
+
+- `/partner/external/v3/general/customers/{customerId}/iaas-paas/used-size` for retrieving the protected size for each module in a customer's Cloud Backup for IaaS + PaaS service.
+
+- `/partner/external/v3/general/customers/{customerId}/iaas-paas/storage-profile-size` for retrieving the size and storage type of each storage profile used for a customer's Cloud Backup for IaaS + PaaS service.
+
+- `/partner/external/v3/general/customers/{customerId}/product/{product}/seats/history` for retrieving the daily user seat history for a customer's service.
+
 ## October 21, 2026
 
 ### Changed

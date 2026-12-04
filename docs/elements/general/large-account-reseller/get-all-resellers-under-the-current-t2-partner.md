@@ -34,7 +34,7 @@ This section outlines the request body parameters required to specify the resell
 
 |Parameter|Description | Type|Required?|
 |---|---|---|---|
-|ResellerIds|Use this if you want to filter resellers by ID. |`list<string>`|No|
+|resellerIds|Use this if you want to filter resellers by ID. |`list<string>`|No|
 
 ## Response
 
@@ -75,7 +75,7 @@ For more details on the HTTP status code, refer to [Http Status Code](https://le
 {
     "data": [
         {
-            "ResellerId": "9d32f11c-aaaa-bbbb-cccc-8fa729bc6103", // The ID of the reseller
+            "ResellerId": "9d32f11c-****-****-****-8fa729bc6103", // The ID of the reseller
             "InviteEmail": "subreseller@demo.com", // The invitation email for the reseller to register for an Elements account
             "Organization": "Sub Reseller Demo Org", // The organization/company name of the reseller
             "Email": "admin@subreseller.com", // The reseller's administrator contact email
