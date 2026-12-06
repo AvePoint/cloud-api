@@ -2,5 +2,15 @@
   href: add-service.md
 - name: Retrieve All Services of Customers
   href: get-all-services.md
-
-   
+- name: Retrieve Cloud Backup for IaaS + PaaS Backup Status
+  href: get-customer-iaas-paas-backup-status.md
+- name: Retrieve Cloud Backup for IaaS + PaaS Azure DevOps Discovery Details
+  href: get-customer-iaas-paas-devops-discovery-details.md
+- name: Retrieve Cloud Backup for IaaS + PaaS Objects by Module
+  href: get-customer-iaas-paas-object-count.md
+- name: Retrieve Cloud Backup for IaaS + PaaS Storage Profile
+  href: get-customer-iaas-paas-storage-profile.md
+- name: Retrieve Cloud Backup for IaaS + PaaS Protected Size
+  href: get-customer-iaas-paas-protected-size.md
+- name: Retrieve Customer Service User Seat History
+  href: get-customer-service-user-seat-history.md

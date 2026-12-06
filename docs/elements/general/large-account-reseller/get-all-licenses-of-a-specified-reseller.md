@@ -32,8 +32,8 @@ This section outlines the parameters optional required to specify paging informa
 
 |Parameter|Description | Type|Required?|
 |---|---|---|---|
-|LicenseIds|Use this if you want to filter pooled subscriptions by ID.|`List<string>`|No|
-|Status|Use this if you want to filter pooled subscriptions by status: <ul><li>**0** - Pending acceptance</li><li>**1** - Accepted</li><li>**2** - Rejected</li><li>**3** - Returned to pool</li><li>**4** - Expired</li></ul> |integer|No|
+|licenseIds|Use this if you want to filter pooled subscriptions by ID.|`List<string>`|No|
+|status|Use this if you want to filter pooled subscriptions by status: <ul><li>**0** - Pending acceptance</li><li>**1** - Accepted</li><li>**2** - Rejected</li><li>**3** - Returned to pool</li><li>**4** - Expired</li></ul> |integer|No|
 
 ## Response
 
@@ -83,7 +83,7 @@ For more details on the HTTP status code, refer to [Http Status Code](https://le
 {
     "data": [
         {
-            "licenseId": "9d32f11c-aaaa-bbbb-cccc-8fa729bc6103", // The ID of the pooled subscription
+            "licenseId": "9d32f11c-****-****-****-8fa729bc6103", // The ID of the pooled subscription
             "product": 2048, // The product code
             "poolName": "Cloud Backup for Microsoft 365", // The name of the pooled subscription
             "storage": "AvePoint Managed Storage", // The storage type

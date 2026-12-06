@@ -52,6 +52,8 @@ See the table below for the services and permissions that can be used for access
 | **Cloud Governance**               | cloudgovernance.fullcontrol.all              | Manage data in Cloud Governance. For details, see [AvePoint Cloud Governance API](https://learn.avepoint.com/cloud-governance-administrator-guide/avepoint-cloud-governance-api.html) |
 | **Confide**               | confide.graph.readwrite.all              | Manage privileged users and permissions in Confide. |
 | **Document Management System Online** | dmso.graph.readwrite.all | Retrieve audit records. |
+|**Cloud Backup for SaaS Applications**|saasbackup.confluence.jobs.read.all|Get Confluence backup job information from Cloud Backup for SaaS Applications.|
+||saasbackup.jira.jobs.read.all|Get Jira backup job information from Cloud Backup for SaaS Applications.|
 
  ## Client Secret
 

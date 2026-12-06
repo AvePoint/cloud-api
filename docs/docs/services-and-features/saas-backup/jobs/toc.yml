@@ -1,0 +1,8 @@
+- name: List Confluence Jobs
+  href: list-confluence-jobs.md
+- name: Retrieve Confluence Job Details
+  href: retrieve-confluence-job-details.md
+- name: List Jira Jobs
+  href: list-jira-jobs.md
+- name: Retrieve Jira Job Details
+  href: retrieve-jira-job-details.md

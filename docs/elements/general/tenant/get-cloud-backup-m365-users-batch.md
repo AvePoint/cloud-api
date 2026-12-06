@@ -1,6 +1,8 @@
-# Retrieve User Protected Status for Customer
+# Retrieve User Protected Status for Customer (Legacy)
 
 Use this API to retrieve the protected status of users in the customer's tenant by Cloud Backup for Microsoft 365.
+
+We recommend that you use the latest version of the [API](../../general/customer/retrieve-customer-protected-data.md) for retrieving customer protected objects, as this legacy version may be deprecated in the future.
 
  ## Permissions
 
