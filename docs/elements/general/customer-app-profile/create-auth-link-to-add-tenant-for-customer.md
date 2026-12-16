@@ -2,7 +2,7 @@
 
 Use this API to generate an authorization link. Customers can use this link to review and consent to the required permissions. Once the authorization process is complete, their Microsoft 365 tenant is added to Elements.
 
-## Permissions
+## Permission
 
 The following permission is required to call the API.  
 You must register an app through Elements > API app registration to authenticate and authorize your access to Elements API. For details, refer to [App Registration](../../../elements/register-app.md).  

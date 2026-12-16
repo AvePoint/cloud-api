@@ -6,3 +6,7 @@
   href: retrieve-customer-protected-objects.md
 - name: Retrieve Customer Protected Data
   href: retrieve-customer-protected-data.md
+- name: Retrieve Cloud Backup Audit Logs
+  href: retrieve-customer-audit-logs.md
+- name: Retrieve Cloud Backup Restore Jobs
+  href: retrieve-customer-restore-sessions.md

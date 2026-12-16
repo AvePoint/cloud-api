@@ -4,7 +4,7 @@ Use this API to retrieve customer's protected objects of Cloud Backup for Micros
 
 We recommend that you use the latest version of the [API](../../general/customer/retrieve-customer-protected-data.md) for retrieving customer protected objects, as this legacy version may be deprecated in the future.
 
-## Permissions
+## Permission
 
 The following permission is required to call the API.  
 You must register an app through Elements > API app registration to authenticate and authorize your access to Elements API. For details, refer to [App Registration](../../register-app.md). 
