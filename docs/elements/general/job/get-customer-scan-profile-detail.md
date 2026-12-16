@@ -2,7 +2,7 @@
 
 Use this API to retrieve the details of a specific scan profile configured in AvePoint Online Services for a customer. 
 
- ## Permissions
+ ## Permission
 
 The following permission is required to call the API.  
 You must register an app through Elements > API app registration to authenticate and authorize your access to Elements API. For details, refer to [App Registration](../../../elements/register-app.md).

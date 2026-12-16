@@ -4,7 +4,7 @@ Use this API to retrieve the status of a service app for a Microsoft 365 tenant.
 
 This API currently supports the following services: baseline management, security and analysis premium services, Azure security management, and Cloud Backup for Microsoft 365. For the full list of services and their apps, refer to [Services](./services.md).
 
-## Permissions
+## Permission
 
 The following permission is required to call the API.  
 You must register an app through Elements > API app registration to authenticate and authorize your access to Elements API. For details, refer to [App Registration](../../../elements/register-app.md).  

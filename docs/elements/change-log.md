@@ -2,6 +2,14 @@
 
 This document provides a detailed log of changes, updates, and enhancements made to the Elements API. It includes information on newly introduced features, improvements to existing functionalities, and any fixes applied. Stay up-to-date with the latest modifications to ensure optimal integration and utilization of the API.
 
+## December 16, 2026
+
+### Added
+
+- `/partner/external/v3/general/customers/{customerId}/audit-logs` for retrieving a customer's Cloud Backup for Microsoft 365 audit log records.
+
+- `/partner/external/v3/general/customers/{customerId}/restore-sessions` for retrieving a customer's Cloud Backup for Microsoft 365 restore jobs.
+
 ## December 2026
 
 ### Added

@@ -4,7 +4,7 @@ Use this API to generate an authorization link that customers can use to authori
 
 This API currently supports the following services: baseline management, security and analysis premium services, Azure security management, and Cloud Backup for Microsoft 365. For the full list of services and their apps, see [Services](./services.md).
 
-## Permissions
+## Permission
 
 The following permission is required to call this API.
 
