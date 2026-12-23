@@ -45,7 +45,7 @@ If the request has been successfully processed, a 200 OK response will be return
 |---|---|---|
 | data | The information of the protected objects returned by the API. | `List<ProtectedObject>` |
 | metadata.skipToken | The token for retrieving the next page. | string |
-| metadata.totalCount | The number of protected objects returned on the current page. | integer |
+| metadata.totalCount | The total number of protected objects. | integer |
 
 
 **Protected Object Information**
@@ -84,7 +84,7 @@ If the request has been successfully processed, a 200 OK response will be return
   ],
   "metadata": {
     "skipToken": "4GIMAVngRri1ua0Kz2Tpjc8flbzJBsxikoRQHGYc5N7druLZYdlbGtKKgg==", // The token for the next page
-    "totalCount": 1 // The number of protected objects on the current page
+    "totalCount": 5 // The total number of protected objects
   }
 }
 ```
@@ -114,7 +114,7 @@ If the request has been successfully processed, a 200 OK response will be return
     ],
     "metadata": {
         "skipToken": "W4hoOmj2XZvar5Ir7+CVg3IYgo3eL9kUtd7JZtmF4FYLdd0grwanhaLnrg==", // The token for the next page
-        "totalCount": 1 // The number of protected objects on the current page
+        "totalCount": 5 // The total number of protected objects
     }
 }
 ```
