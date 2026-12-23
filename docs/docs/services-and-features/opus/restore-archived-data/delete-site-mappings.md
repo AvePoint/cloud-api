@@ -13,7 +13,7 @@ You must register an app through AvePoint Online Services > App registrations to
 
 ## Request
 
-TThis section describes the HTTP method and endpoint used to delete site mappings in a batch.
+This section describes the HTTP method and endpoint used to delete site mappings in a batch.
 
 | Method | Endpoint | Description |
 |---|---|---|
