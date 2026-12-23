@@ -1,3 +1,7 @@
+- name: Add Site Mappings
+  href: add-site-mappings.md
+- name: Delete Site Mappings
+  href: delete-site-mappings.md
 - name: Has Archived Site Collection Data
   href: has-archived-site-collection-data.md
 - name: Has Archived Team/Group Data
