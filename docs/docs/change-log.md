@@ -2,6 +2,18 @@
 
 This document provides a detailed log of changes, updates, and enhancements made to the AvePoint Graph API. It includes information on newly introduced features, improvements to existing functionalities, and any fixes applied. Stay up-to-date with the latest modifications to ensure optimal integration and utilization of the API.
 
+
+## December 23, 2026
+
+### Added
+
+- **Opus**
+  - Introduced the following new endpoints:
+
+    - `/records/restore/site-mappings/batch` for adding or updating site mappings in a batch.
+
+    - `/records/restore/site-mappings/deletion` for deleting site mappings by their source URLs in a batch. 
+
 ## December 6, 2026
 
 ### Added
